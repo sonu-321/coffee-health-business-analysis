@@ -1,0 +1,103 @@
+# EDA Visualization Analysis
+
+## 1. Distribution of Sleep Hours
+
+The histogram shows that most individuals in the dataset sleep between approximately 5.5 and 7.5 hours. The average sleep duration is 6.64 hours, while the median is 6.6 hours. The distribution is concentrated around the middle range, with fewer observations at the extreme ends.
+
+**Business relevance:** Understanding sleep patterns can help a coffee business study consumer lifestyle habits and develop responsible consumption-related communication.
+
+## 2. Distribution of Coffee Intake
+
+The histogram shows that coffee intake is concentrated mainly between 1 and 4 units, with the highest concentration around 2–3 units. There are also some individuals with zero intake and a smaller number with relatively high intake.
+
+**Business relevance:** This helps identify common consumption patterns and understand the variation in coffee consumption among individuals.
+
+## 3. Sleep Hours Across Stress Levels
+
+The boxplot shows clear differences in sleep duration across stress groups.
+
+- Low stress: Average sleep duration is 7.25 hours.
+- Medium stress: Average sleep duration is 5.58 hours.
+- High stress: Average sleep duration is 4.45 hours.
+
+Individuals in the Low-stress group report higher average sleep duration than those in the High-stress group. The difference between their average sleep durations is approximately 2.80 hours.
+
+**Business relevance:** Stress level appears to be an important factor associated with sleep patterns in this dataset.
+
+## 4. Coffee Intake and Sleep Hours Across Stress Levels
+
+The scatterplot examines the relationship between coffee intake and sleep hours, with observations grouped by stress level.
+
+The graph shows that sleep duration varies considerably across stress groups. The Low-stress group generally has higher sleep durations, while the High-stress group has lower sleep durations. Coffee intake values overlap across the groups.
+
+Group-wise correlations between coffee intake and sleep hours are:
+
+- Low stress: -0.1442
+- Medium stress: -0.0397
+- High stress: 0.0223
+
+These results suggest that the association between coffee intake and sleep duration may differ across stress groups. The interaction regression model is used to investigate this further.
+
+## 5. Sleep Hours Across Occupations
+
+The boxplot shows that average sleep duration is quite similar across occupations.
+
+- Healthcare: 6.67 hours
+- Office: 6.61 hours
+- Other: 6.62 hours
+- Service: 6.63 hours
+- Student: 6.64 hours
+
+The difference between the highest and lowest group averages is only 0.06 hours.
+
+**Business relevance:** Occupation does not show substantial variation in average sleep duration in this dataset.
+
+## 6. Sleep Hours Across Gender
+
+The average sleep duration is approximately 6.64 hours for both Female and Male categories. The Other category has an average of approximately 6.59 hours.
+
+The differences across gender categories are very small. The Other category also has fewer observations than the other two groups.
+
+**Business relevance:** Gender-based differences in sleep duration appear limited in this dataset.
+
+## 7. Average Sleep Hours Across Countries
+
+The country-wise average sleep duration ranges from approximately 6.52 to 6.71 hours.
+
+China has the lowest average at approximately 6.52 hours, while France has the highest at approximately 6.71 hours. The overall difference is small.
+
+**Business relevance:** Country-wise differences in average sleep duration are limited in this synthetic dataset. These findings should not be treated as actual national population statistics.
+
+## 8. Distribution of Stress Levels
+
+The stress-level distribution shows:
+
+- Low stress: 6,989 individuals (69.89%)
+- Medium stress: 2,050 individuals (20.50%)
+- High stress: 961 individuals (9.61%)
+
+The Low-stress category represents the largest share of observations, while the High-stress category represents the smallest share.
+
+**Business relevance:** The unequal group sizes should be considered when comparing sleep patterns across stress categories.
+
+## 9. Coffee Intake Across Stress Levels
+
+The boxplot indicates that median coffee intake is slightly higher among individuals with Medium and High stress levels compared with those in the Low-stress group.
+
+The approximate median values are:
+
+- Low stress: 2.3
+- Medium stress: 2.8
+- High stress: 3.0
+
+However, the distributions overlap considerably, indicating variation in coffee intake within every stress category. Some high coffee-intake observations are also visible as potential outliers.
+
+**Business relevance:** This pattern provides a reason to investigate the relationship between coffee intake and stress level further through regression analysis.
+
+## Overall EDA Findings
+
+The exploratory analysis indicates that sleep duration differs considerably across stress groups, while average sleep duration varies only slightly across gender, occupation and country categories.
+
+Coffee intake also shows some variation across stress groups. These observations helped determine the variables and interaction term used in the regression models.
+
+All findings are based on a synthetic dataset and indicate associations rather than causal relationships.
