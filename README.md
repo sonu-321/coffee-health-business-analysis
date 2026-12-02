@@ -1,40 +1,36 @@
-# Coffee Health & Business Analytics
+# Python Notebooks
 
-## Project Overview
-This project explores the relationship between coffee consumption, lifestyle factors and individual sleep patterns using data analytics techniques.
+## Project: Coffee Health Business Analysis
 
-## Business Case
-**Industry:** Coffee and Beverage Industry
+**Student Roll Number:** 26PGDM071
 
-**Business Scenario:** A hypothetical global coffee brand aims to understand how coffee consumption and lifestyle characteristics are associated with sleep duration among consumers.
+This folder contains the completed Google Colab notebook used for the Python-based analysis of the Global Coffee Health Dataset.
 
-## Business Problem
-The business lacks sufficient consumer insights into how coffee consumption and lifestyle characteristics are associated with sleep duration across different demographic groups.
+### Notebook
 
-## Key Business Question
-To what extent are coffee consumption and lifestyle factors associated with individuals' sleep duration, and does this relationship differ according to their stress levels?
+`Coffee_Health_Analytics_26PGDM071.ipynb`
 
-## Dataset
-Global Coffee Health Dataset – Kaggle
+### Work Covered
 
-[Dataset Source](https://www.kaggle.com/datasets/uom190346a/global-coffee-health-dataset)
+1. Dataset loading and inspection
+2. Data cleaning and quality checks
+3. Descriptive statistics
+4. Exploratory Data Analysis (EDA)
+5. Data visualisations
+6. Outlier and correlation analysis
+7. Multiple Linear Regression without interaction
+8. Multiple Linear Regression with interaction terms
+9. Model comparison and evaluation
+10. Residual diagnostics
 
-## Tools & Technologies
+### Tools and Libraries
+
 - Python
-- Google Colab
-- Pandas and NumPy
-- Matplotlib and Seaborn
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
 - Statsmodels
-- SQL (SQLite)
-- GitHub
-- Kaggle Notebook
+- Google Colab
 
-## Project Structure
-- `data/` – Dataset information and data dictionary
-- `notebooks/` – Python analysis notebooks
-- `sql/` – SQL queries and database schema
-- `outputs/` – Charts and analysis results
-- `report/` – Final project report
-
-## Project Status
-Currently in the initial setup and business problem definition stage.
+The notebook contains the Python code, analytical outputs and visualisations used in this project.
