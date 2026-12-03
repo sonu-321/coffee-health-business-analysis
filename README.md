@@ -44,3 +44,23 @@ The complete analysis notebook is available on Kaggle:
 
 https://www.kaggle.com/code/gayatri2132/coffee-consumption-and-sleep-health-analysis?utm_source=chatgpt.com
 
+## Project Files & Resources
+
+### 1. Python Analysis
+- [Google Colab Notebook](https://colab.research.google.com/drive/1CvY0EAS-LdrIcmxQtjFT1ijq6sA3qXsG?usp=sharing[Coffee_Health_Analytics_26PGDM071 (1).ipynb](https://github.com/user-attachments/files/35824698/Coffee_Health_Analytics_26PGDM071.1.ipynb)
+)
+- [Python Analysis File (.py)](PASTE_PYTHON_FILE_LINK_HERE)
+
+### 2. SQL Analysis[coffee_health.db.csv](https://github.com/user-attachments/files/35824724/coffee_health.db.csv)
+
+- [SQL Analysis CSV Output](PASTE_SQL_CSV_LINK_HERE)
+  
+
+### 3. Kaggle
+- [Kaggle Notebook](https://www.kaggle.com/code/gayatri2132/coffee-consumption-and-sleep-health-analysis)
+
+### 4. Project Report
+- Final Coffee Health Analytics Report [Coffee_Health_Analytics_Report_26PGDM071_Final.docx](https://github.com/user-attachments/files/35824813/Coffee_Health_Analytics_Report_26PGDM071_Final.docx)
+
+
+
