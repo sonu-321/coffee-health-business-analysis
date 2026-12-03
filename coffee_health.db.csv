@@ -2,3 +2,130 @@
 "High","961","2.98","4.45"
 "Low","6989","2.37","7.25"
 "Medium","2050","2.76","5.58"
+
+SELECT *
+FROM coffee_health
+LIMIT 10;
+
+--Filtering with WHERE, AND and ORDER BY
+SELECT ID, Age, Gender, Coffee_Intake, Sleep_Hours, Stress_Level
+FROM coffee_health
+WHERE Coffee_Intake >= 3
+AND Stress_Level = 'High'
+ORDER BY Coffee_Intake DESC;
+
+--Filtering with OR and IN 
+SELECT ID, Age, Gender, Coffee_Intake, Sleep_Hours, Stress_Level
+FROM coffee_health
+WHERE Stress_Level IN ('High', 'Medium')
+AND Gender = 'Female'
+ORDER BY Sleep_Hours ASC;
+
+--Filtering using BETWEEN 
+SELECT ID, Age, Coffee_Intake, Sleep_Hours, Stress_Level
+FROM coffee_health
+WHERE Age BETWEEN 25 AND 40
+ORDER BY Age ASC;
+
+-- aggregate analysis by stress level
+SELECT
+    Stress_Level,
+    COUNT(*) AS Total_Individuals,
+    ROUND(AVG(Coffee_Intake), 2) AS Average_Coffee_Intake,
+    ROUND(AVG(Sleep_Hours), 2) AS Average_Sleep_Hours,
+    ROUND(MIN(Sleep_Hours), 2) AS Minimum_Sleep_Hours,
+    ROUND(MAX(Sleep_Hours), 2) AS Maximum_Sleep_Hours
+FROM coffee_health 
+
+-- Handling missing values using isnull
+SELECT
+    COUNT(*) AS Total_Records,
+    COUNT(Health_Issues) AS Available_Health_Records,
+    COUNT(*) - COUNT(Health_Issues) AS Missing_Health_Records
+FROM coffee_health
+WHERE Health_Issues IS NULL;
+
+--Handling missing values using COALESCE
+SELECT
+    COALESCE(Health_Issues, 'Not Reported') AS Health_Status,
+    COUNT(*) AS Total_Individuals
+FROM coffee_health
+GROUP BY COALESCE(Health_Issues, 'Not Reported')
+ORDER BY Total_Individuals DESC;
+
+--GROUP BY with HAVING
+SELECT
+    Stress_Level,
+    COUNT(*) AS Total_Individuals,
+    ROUND(AVG(Sleep_Hours), 2) AS Average_Sleep
+FROM coffee_health
+GROUP BY Stress_Level
+HAVING AVG(Sleep_Hours) < 6.5;
+
+SELECT name
+FROM sqlite_master
+WHERE type = 'table';
+
+PRAGMA table_info(coffee_health);
+
+CREATE TABLE coffee_lifestyle AS
+SELECT ID, Coffee_Intake, Sleep_Hours, Stress_Level, BMI, Health_Issues
+FROM coffee_health;
+
+SELECT p.ID, p.Age, p.Gender,
+       l.Coffee_Intake, l.Sleep_Hours, l.Stress_Level
+FROM consumer_profile p
+INNER JOIN coffee_lifestyle l
+ON p.ID = l.ID
+LIMIT 20;
+
+SELECT p.ID, p.Age, p.Gender,
+       l.Coffee_Intake, l.Sleep_Hours
+FROM consumer_profile p
+LEFT JOIN coffee_lifestyle l
+ON p.ID = l.ID
+LIMIT 20;
+
+SELECT
+    Stress_Level,
+    ROUND(AVG(Coffee_Intake), 2) AS Avg_Coffee_Intake,
+    ROUND(AVG(Sleep_Hours), 2) AS Avg_Sleep_Hours
+FROM coffee_health
+GROUP BY Stress_Level
+ORDER BY Avg_Sleep_Hours ASC;
+
+SELECT
+    Stress_Level,
+    COUNT(*) AS Total_Individuals,
+    ROUND(AVG(Coffee_Intake), 2) AS Avg_Coffee_Intake,
+    ROUND(AVG(Sleep_Hours), 2) AS Avg_Sleep_Hours
+FROM coffee_health
+GROUP BY Stress_Level;
+
+
+SELECT
+    Stress_Level,
+    COUNT(*) AS Total_Individuals,
+    ROUND(SUM(Coffee_Intake), 2) AS Total_Coffee_Intake,
+    ROUND(AVG(Sleep_Hours), 2) AS Average_Sleep_Hours
+FROM coffee_health
+WHERE Stress_Level = 'High'
+   OR Stress_Level = 'Medium'
+GROUP BY Stress_Level;
+
+SELECT Stress_Level,
+       COUNT(*) AS Total_Individuals,
+       AVG(Coffee_Intake) AS Avg_Coffee_Intake,
+       AVG(Sleep_Hours) AS Avg_Sleep_Hours
+FROM coffee_health
+GROUP BY Stress_Level;
+
+SELECT
+    Stress_Level,
+    COUNT(*) AS Total_Individuals,
+    ROUND(AVG(Coffee_Intake), 2) AS Avg_Coffee_Intake,
+    ROUND(AVG(Sleep_Hours), 2) AS Avg_Sleep_Hours
+FROM coffee_health
+GROUP BY Stress_Level;
+
+[SQL Coding File](./coffee_health_analysis.sql)
