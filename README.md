@@ -34,3 +34,13 @@ This folder contains the completed Google Colab notebook used for the Python-bas
 - Google Colab
 
 The notebook contains the Python code, analytical outputs and visualisations used in this project.
+
+## Kaggle Notebook
+
+The complete analysis notebook is available on Kaggle:
+
+[Coffee Consumption and Sleep Health Analysis](https://www.kaggle.com/code/gayatri2132/coffee-consumption-and-sleep-health-analysis)
+[Coffee_Health_Analytics_Report_26PGDM071_Final.docx](https://github.com/user-attachments/files/35824287/Coffee_Health_Analytics_Report_26PGDM071_Final.docx)
+
+https://www.kaggle.com/code/gayatri2132/coffee-consumption-and-sleep-health-analysis?utm_source=chatgpt.com
+
